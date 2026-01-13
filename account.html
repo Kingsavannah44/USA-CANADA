@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - ImmigrationPro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-content">
+        <h1 class="nav-title">Immigration Pro</h1>
+        <p class="nav-brief">
+          Your gateway to job opportunities in the USA and Canada
+        </p>
+        <div class="nav-flags">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg"
+            alt="USA Flag"
+            class="nav-flag"
+          />
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+            alt="Canada Flag"
+            class="nav-flag"
+          />
+        </div>
+        <a href="index.html" class="nav-btn nav-btn-primary">
+          ← Back to Home
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="account-page">
+        <div class="account-container">
+          <h1>Create Your Account</h1>
+          <p>
+            Join thousands of immigrants who have successfully built their
+            careers with ImmigrationPro
+          </p>
+
+          <form id="accountForm" class="account-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">
+                  <span class="form-icon">👤</span>
+                  Full Name *
+                </label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  required
+                  minlength="2"
+                  placeholder="Enter your full name"
+                />
+                <div class="error-message">
+                  Please enter a valid full name (minimum 2 characters)
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="dob">
+                  <span class="form-icon">📅</span>
+                  Date of Birth *
+                </label>
+                <input
+                  type="date"
+                  id="dob"
+                  name="dob"
+                  required
+                  max="2006-01-01"
+                  placeholder="Select your date of birth"
+                />
+                <div class="error-message">
+                  Please enter a valid date of birth
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nationality">
+                  <span class="form-icon">🌍</span>
+                  Nationality *
+                </label>
+                <input
+                  type="text"
+                  id="nationality"
+                  name="nationality"
+                  required
+                  minlength="2"
+                  placeholder="Enter your nationality"
+                />
+                <div class="error-message">Please enter a valid nationality</div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">
+                  <span class="form-icon">✉️</span>
+                  Email Address *
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="Enter your email address"
+                />
+                <div class="error-message">
+                  Please enter a valid email address
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">
+                  <span class="form-icon">📞</span>
+                  Phone Number *
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  pattern="[0-9+\-\s\(\)]*"
+                  minlength="10"
+                  placeholder="Enter your phone number"
+                />
+                <div class="error-message">Please enter a valid phone number</div>
+              </div>
+
+              <div class="form-group">
+                <label for="address">
+                  <span class="form-icon">🏠</span>
+                  Current Address *
+                </label>
+                <textarea
+                  id="address"
+                  name="address"
+                  rows="3"
+                  required
+                  minlength="10"
+                  placeholder="Enter your complete current address"
+                ></textarea>
+                <div class="error-message">
+                  Please enter a complete address (minimum 10 characters)
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span class="btn-icon">🚀</span>
+                Create Account
+              </button>
+              <p class="form-note">
+                By creating an account, you agree to our
+                <a href="#terms" class="link-highlight">Terms & Conditions</a>
+              </p>
+            </div>
+          </form>
+
+          <div class="account-footer">
+            <p>Already have an account? <a href="login.html">Sign In</a></p>
+            <p>
+              By creating an account, you agree to our
+              <a href="#terms">Terms & Conditions</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>ImmigrationPro</h3>
+          <p>
+            Your trusted partner for finding job opportunities in the USA and
+            Canada. We help immigrants build successful careers abroad.
+          </p>
+          <div class="footer-flags">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg"
+              alt="USA Flag"
+              class="footer-flag"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+              alt="Canada Flag"
+              class="footer-flag"
+            />
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="jobs.html">Browse Jobs</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#terms">Terms & Conditions</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#cookies">Cookie Policy</a></li>
+            <li><a href="#disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <ul class="contact-info">
+            <li>
+              <span class="contact-icon">📧</span>
+              <a href="mailto:info@immigrationpro.com"
+                >info@immigrationpro.com</a
+              >
+            </li>
+            <li>
+              <span class="contact-icon">📞</span>
+              <a href="tel:+1-800-IMM-PRO">+1-800-IMM-PRO</a>
+            </li>
+            <li>
+              <span class="contact-icon">📍</span>
+              <span
+                >123 Immigration Way, Suite 100<br />New York, NY 10001</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ImmigrationPro. All rights reserved.</p>
+        <p class="footer-tagline">
+          Connecting dreamers to opportunities worldwide
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

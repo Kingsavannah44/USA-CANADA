@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Listings - ImmigrationPro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-content">
+        <h1 class="nav-title">Immigration Pro</h1>
+        <p class="nav-brief">
+          Your gateway to job opportunities in the USA and Canada
+        </p>
+        <div class="nav-flags">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg"
+            alt="USA Flag"
+            class="nav-flag"
+          />
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+            alt="Canada Flag"
+            class="nav-flag"
+          />
+        </div>
+        <a href="index.html" class="nav-btn nav-btn-primary">
+          ← Back to Home
+        </a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="jobs-page">
+        <h1>Available Job Opportunities</h1>
+        <p>Explore job openings in the USA and Canada</p>
+        <div class="jobs-search">
+          <input
+            type="text"
+            id="jobSearch"
+            placeholder="Search jobs by title, company, or location..."
+            class="search-input"
+          />
+          <button class="search-btn" onclick="searchJobs()">
+            <span>🔍</span> Search
+          </button>
+        </div>
+        <div class="jobs-filter">
+          <button class="filter-btn active" onclick="filterJobs('all')">
+            All Jobs
+          </button>
+          <button class="filter-btn" onclick="filterJobs('usa')">
+            USA Jobs
+          </button>
+          <button class="filter-btn" onclick="filterJobs('canada')">
+            Canada Jobs
+          </button>
+        </div>
+
+        <div class="jobs-container">
+          <!-- USA Jobs -->
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Software Engineering Workspace"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Software Engineer</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">TechCorp Inc.</p>
+            <p class="location">San Francisco, CA</p>
+            <p class="salary">$120,000 - $160,000/year</p>
+            <p class="description">
+              Join our innovative team to develop cutting-edge software
+              solutions. Experience with React, Node.js, and cloud technologies
+              required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Remote</span>
+              <span class="tag">Tech</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Data Analytics Workspace"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Data Scientist</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">DataAnalytics Co.</p>
+            <p class="location">New York, NY</p>
+            <p class="salary">$110,000 - $140,000/year</p>
+            <p class="description">
+              Analyze large datasets to drive business insights. Python, R, and
+              machine learning experience required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Data</span>
+              <span class="tag">Analytics</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Marketing Workspace"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Marketing Manager</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Global Marketing Solutions</p>
+            <p class="location">Chicago, IL</p>
+            <p class="salary">$90,000 - $120,000/year</p>
+            <p class="description">
+              Lead marketing campaigns and strategies. Digital marketing
+              experience and leadership skills required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Marketing</span>
+              <span class="tag">Management</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Design Workspace"
+              />
+            </div>
+            <div class="job-header">
+              <h3>UX/UI Designer</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Creative Design Studio</p>
+            <p class="location">Austin, TX</p>
+            <p class="salary">$85,000 - $115,000/year</p>
+            <p class="description">
+              Create beautiful and intuitive user experiences. Proficiency in
+              Figma, Adobe Creative Suite, and user research required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Design</span>
+              <span class="tag">Creative</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Server Room"
+              />
+            </div>
+            <div class="job-header">
+              <h3>DevOps Engineer</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">CloudTech Systems</p>
+            <p class="location">Seattle, WA</p>
+            <p class="salary">$130,000 - $170,000/year</p>
+            <p class="description">
+              Build and maintain CI/CD pipelines and cloud infrastructure. AWS,
+              Docker, and Kubernetes expertise required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">DevOps</span>
+              <span class="tag">Cloud</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Financial Charts"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Financial Analyst</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Wall Street Analytics</p>
+            <p class="location">New York, NY</p>
+            <p class="salary">$95,000 - $125,000/year</p>
+            <p class="description">
+              Analyze financial data and create investment reports. CFA
+              certification and Excel expertise preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Finance</span>
+              <span class="tag">Analytics</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Hospital"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Healthcare Administrator</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">MedCare Solutions</p>
+            <p class="location">Boston, MA</p>
+            <p class="salary">$80,000 - $110,000/year</p>
+            <p class="description">
+              Manage healthcare operations and ensure regulatory compliance.
+              Healthcare management experience required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Healthcare</span>
+              <span class="tag">Management</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Engineering Workshop"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Mechanical Engineer</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Innovative Engineering Corp</p>
+            <p class="location">Detroit, MI</p>
+            <p class="salary">$85,000 - $115,000/year</p>
+            <p class="description">
+              Design and develop mechanical systems. CAD software proficiency
+              and engineering degree required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Engineering</span>
+              <span class="tag">Manufacturing</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <!-- New USA Jobs: Housewife, Plumber, Cleaner -->
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Domestic Work"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Housewife</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">HomeCare Services</p>
+            <p class="location">Various Locations</p>
+            <p class="salary">$30,000 - $50,000/year</p>
+            <p class="description">
+              Provide domestic care and household management. Experience in
+              cooking, cleaning, and childcare preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Domestic</span>
+              <span class="tag">Care</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Plumbing Work"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Plumber</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Expert Plumbing Services</p>
+            <p class="location">Los Angeles, CA</p>
+            <p class="salary">$55,000 - $85,000/year</p>
+            <p class="description">
+              Install and repair plumbing systems. License and experience
+              required. Competitive benefits package offered.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Trades</span>
+              <span class="tag">Construction</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="usa">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Professional Cleaning Services"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Cleaner</h3>
+              <span class="country-flag">🇺🇸</span>
+            </div>
+            <p class="company">Sparkle Clean Solutions</p>
+            <p class="location">Miami, FL</p>
+            <p class="salary">$28,000 - $45,000/year</p>
+            <p class="description">
+              Maintain clean and sanitary environments. Attention to detail and
+              reliability are essential. Flexible hours available.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Part-time</span>
+              <span class="tag">Maintenance</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <!-- Canada Jobs -->
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Coding Workspace"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Software Developer</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Northern Tech Solutions</p>
+            <p class="location">Toronto, ON</p>
+            <p class="salary">CAD $85,000 - $110,000/year</p>
+            <p class="description">
+              Develop web applications using modern technologies. JavaScript,
+              React, and Node.js experience preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Remote</span>
+              <span class="tag">Tech</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Business Analytics"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Business Analyst</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Maple Analytics</p>
+            <p class="location">Vancouver, BC</p>
+            <p class="salary">CAD $75,000 - $95,000/year</p>
+            <p class="description">
+              Analyze business processes and provide insights. SQL, Excel, and
+              analytical skills required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Analytics</span>
+              <span class="tag">Business</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Project Management"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Project Manager</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Prairie Project Management</p>
+            <p class="location">Calgary, AB</p>
+            <p class="salary">CAD $80,000 - $105,000/year</p>
+            <p class="description">
+              Manage IT projects from inception to completion. PMP certification
+              and experience preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Management</span>
+              <span class="tag">IT</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Nursing Care"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Nursing Professional</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Canadian Healthcare Network</p>
+            <p class="location">Montreal, QC</p>
+            <p class="salary">CAD $70,000 - $90,000/year</p>
+            <p class="description">
+              Provide patient care in a modern healthcare facility. RN
+              certification and French language skills preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Healthcare</span>
+              <span class="tag">Nursing</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Environmental Research"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Environmental Scientist</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Green Canada Research</p>
+            <p class="location">Ottawa, ON</p>
+            <p class="salary">CAD $65,000 - $85,000/year</p>
+            <p class="description">
+              Conduct environmental research and impact assessments.
+              Environmental science degree and GIS experience required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Environment</span>
+              <span class="tag">Research</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Supply Chain Logistics"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Supply Chain Manager</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Logistics Canada Inc.</p>
+            <p class="location">Winnipeg, MB</p>
+            <p class="salary">CAD $75,000 - $100,000/year</p>
+            <p class="description">
+              Optimize supply chain operations and logistics. Supply chain
+              certification and management experience required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Logistics</span>
+              <span class="tag">Management</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="AI and Machine Learning"
+              />
+            </div>
+            <div class="job-header">
+              <h3>AI/ML Engineer</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Canadian AI Labs</p>
+            <p class="location">Waterloo, ON</p>
+            <p class="salary">CAD $90,000 - $130,000/year</p>
+            <p class="description">
+              Develop machine learning models and AI solutions. Python,
+              TensorFlow, and research experience required.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">AI</span>
+              <span class="tag">Research</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <!-- New Canada Jobs: Housewife, Plumber, Cleaner -->
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Domestic Work"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Housewife</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Canadian Home Services</p>
+            <p class="location">Various Locations</p>
+            <p class="salary">CAD $35,000 - $55,000/year</p>
+            <p class="description">
+              Provide domestic care and household management. Experience in
+              cooking, cleaning, and childcare preferred.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Domestic</span>
+              <span class="tag">Care</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Plumbing Work"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Plumber</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">Maple Leaf Plumbing</p>
+            <p class="location">Toronto, ON</p>
+            <p class="salary">CAD $60,000 - $90,000/year</p>
+            <p class="description">
+              Install and repair plumbing systems. License and experience
+              required. Competitive benefits package offered.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Trades</span>
+              <span class="tag">Construction</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+
+          <div class="job-card" data-country="canada">
+            <div class="job-image">
+              <img
+                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="Professional Cleaning Services"
+              />
+            </div>
+            <div class="job-header">
+              <h3>Cleaner</h3>
+              <span class="country-flag">🇨🇦</span>
+            </div>
+            <p class="company">True North Cleaners</p>
+            <p class="location">Vancouver, BC</p>
+            <p class="salary">CAD $30,000 - $48,000/year</p>
+            <p class="description">
+              Maintain clean and sanitary environments. Attention to detail and
+              reliability are essential. Flexible hours available.
+            </p>
+            <div class="job-tags">
+              <span class="tag">Full-time</span>
+              <span class="tag">Part-time</span>
+              <span class="tag">Maintenance</span>
+            </div>
+            <button class="btn btn-primary">Apply Now</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>ImmigrationPro</h3>
+          <p>
+            Your trusted partner for finding job opportunities in the USA and
+            Canada. We help immigrants build successful careers abroad.
+          </p>
+          <div class="footer-flags">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg"
+              alt="USA Flag"
+              class="footer-flag"
+            />
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg"
+              alt="Canada Flag"
+              class="footer-flag"
+            />
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#register">Create Account</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#terms">Terms & Conditions</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#cookies">Cookie Policy</a></li>
+            <li><a href="#disclaimer">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <ul class="contact-info">
+            <li>
+              <span class="contact-icon">📧</span>
+              <a href="mailto:info@immigrationpro.com"
+                >info@immigrationpro.com</a
+              >
+            </li>
+            <li>
+              <span class="contact-icon">📞</span>
+              <a href="tel:+1-800-IMM-PRO">+1-800-IMM-PRO</a>
+            </li>
+            <li>
+              <span class="contact-icon">📍</span>
+              <span
+                >123 Immigration Way, Suite 100<br />New York, NY 10001</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ImmigrationPro. All rights reserved.</p>
+        <p class="footer-tagline">
+          Connecting dreamers to opportunities worldwide
+        </p>
+      </div>
+    </footer>
+
+    <!-- Application Form Modal -->
+    <div id="applicationModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeApplicationModal()">&times;</span>
+        <h2>Apply for Position</h2>
+        <div
+          id="jobDetails"
+          style="
+            background: #f5f5f5;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+          "
+        >
+          <h3
+            id="modalJobTitle"
+            style="color: var(--primary); margin-bottom: 0.5rem"
+          ></h3>
+          <p id="modalJobCompany" style="margin: 0; font-weight: 600"></p>
+          <p id="modalJobLocation" style="margin: 0; color: #666"></p>
+        </div>
+        <form id="applicationForm">
+          <input type="hidden" id="jobTitle" name="jobTitle" />
+          <input type="hidden" id="jobCompany" name="jobCompany" />
+          <input type="hidden" id="jobLocation" name="jobLocation" />
+
+          <div class="modal-scroll-pane">
+            <div class="form-group">
+              <label for="applicantName">Full Name *</label>
+              <input
+                type="text"
+                id="applicantName"
+                name="applicantName"
+                required
+                minlength="2"
+                placeholder="Enter your full name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="applicantEmail">Email Address *</label>
+              <input
+                type="email"
+                id="applicantEmail"
+                name="applicantEmail"
+                required
+                placeholder="Enter your email address"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="applicantPhone">Phone Number *</label>
+              <input
+                type="tel"
+                id="applicantPhone"
+                name="applicantPhone"
+                required
+                pattern="[0-9+\-\s\(\)]*"
+                minlength="10"
+                placeholder="Enter your phone number"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="coverLetter">Cover Letter *</label>
+              <textarea
+                id="coverLetter"
+                name="coverLetter"
+                rows="4"
+                required
+                minlength="50"
+                placeholder="Tell us why you're a good fit for this position (minimum 50 characters)"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="resumeFile">Resume/CV (PDF, DOC, DOCX) *</label>
+              <input
+                type="file"
+                id="resumeFile"
+                name="resumeFile"
+                accept=".pdf,.doc,.docx"
+                required
+              />
+              <small style="color: #666; font-size: 0.85rem"
+                >Maximum file size: 5MB</small
+              >
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary"
+              style="
+                width: 100%;
+                margin-top: 1rem;
+                padding: 1rem;
+                font-size: 1.1rem;
+              "
+            >
+              Submit Application
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+      <div class="modal-content" style="text-align: center; max-width: 450px">
+        <div style="font-size: 4rem; margin-bottom: 1rem">✅</div>
+        <h2 style="color: #28a745">Application Submitted!</h2>
+        <p>
+          Your application has been successfully submitted. Our team will review
+          it and contact you within 24-48 hours.
+        </p>
+        <p style="font-size: 0.9rem; color: #666">
+          A confirmation email has been sent to your email address.
+        </p>
+        <button
+          class="btn btn-primary"
+          onclick="closeSuccessModal()"
+          style="margin-top: 1rem"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

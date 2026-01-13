@@ -1,0 +1,299 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "company": "TechCorp Inc.",
+      "location": "San Francisco, CA",
+      "salary": "$120,000 - $160,000/year",
+      "country": "usa",
+      "description": "Join our innovative team to develop cutting-edge software solutions. Experience with React, Node.js, and cloud technologies required.",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Remote", "Tech"]
+    },
+    {
+      "id": 2,
+      "title": "Data Scientist",
+      "company": "DataAnalytics Co.",
+      "location": "New York, NY",
+      "salary": "$110,000 - $140,000/year",
+      "country": "usa",
+      "description": "Analyze large datasets to drive business insights. Python, R, and machine learning experience required.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Data", "Analytics"]
+    },
+    {
+      "id": 3,
+      "title": "Marketing Manager",
+      "company": "Global Marketing Solutions",
+      "location": "Chicago, IL",
+      "salary": "$90,000 - $120,000/year",
+      "country": "usa",
+      "description": "Lead marketing campaigns and strategies. Digital marketing experience and leadership skills required.",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Marketing", "Management"]
+    },
+    {
+      "id": 4,
+      "title": "UX/UI Designer",
+      "company": "Creative Design Studio",
+      "location": "Austin, TX",
+      "salary": "$85,000 - $115,000/year",
+      "country": "usa",
+      "description": "Create beautiful and intuitive user experiences. Proficiency in Figma, Adobe Creative Suite, and user research required.",
+      "image": "https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Design", "Creative"]
+    },
+    {
+      "id": 5,
+      "title": "DevOps Engineer",
+      "company": "CloudTech Systems",
+      "location": "Seattle, WA",
+      "salary": "$130,000 - $170,000/year",
+      "country": "usa",
+      "description": "Build and maintain CI/CD pipelines and cloud infrastructure. AWS, Docker, and Kubernetes expertise required.",
+      "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "DevOps", "Cloud"]
+    },
+    {
+      "id": 6,
+      "title": "Financial Analyst",
+      "company": "Wall Street Analytics",
+      "location": "New York, NY",
+      "salary": "$95,000 - $125,000/year",
+      "country": "usa",
+      "description": "Analyze financial data and create investment reports. CFA certification and Excel expertise preferred.",
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Finance", "Analytics"]
+    },
+    {
+      "id": 7,
+      "title": "Healthcare Administrator",
+      "company": "MedCare Solutions",
+      "location": "Boston, MA",
+      "salary": "$80,000 - $110,000/year",
+      "country": "usa",
+      "description": "Manage healthcare operations and ensure regulatory compliance. Healthcare management experience required.",
+      "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Healthcare", "Management"]
+    },
+    {
+      "id": 8,
+      "title": "Mechanical Engineer",
+      "company": "Innovative Engineering Corp",
+      "location": "Detroit, MI",
+      "salary": "$85,000 - $115,000/year",
+      "country": "usa",
+      "description": "Design and develop mechanical systems. CAD software proficiency and engineering degree required.",
+      "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Engineering", "Manufacturing"]
+    },
+    {
+      "id": 9,
+      "title": "Housewife",
+      "company": "HomeCare Services",
+      "location": "Various Locations",
+      "salary": "$30,000 - $50,000/year",
+      "country": "usa",
+      "description": "Provide domestic care and household management. Experience in cooking, cleaning, and childcare preferred.",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Domestic", "Care"]
+    },
+    {
+      "id": 10,
+      "title": "Plumber",
+      "company": "Expert Plumbing Services",
+      "location": "Los Angeles, CA",
+      "salary": "$55,000 - $85,000/year",
+      "country": "usa",
+      "description": "Install and repair plumbing systems. License and experience required. Competitive benefits package offered.",
+      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Trades", "Construction"]
+    },
+    {
+      "id": 11,
+      "title": "Cleaner",
+      "company": "Sparkle Clean Solutions",
+      "location": "Miami, FL",
+      "salary": "$28,000 - $45,000/year",
+      "country": "usa",
+      "description": "Maintain clean and sanitary environments. Attention to detail and reliability are essential. Flexible hours available.",
+      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Part-time", "Maintenance"]
+    },
+    {
+      "id": 12,
+      "title": "Software Developer",
+      "company": "Northern Tech Solutions",
+      "location": "Toronto, ON",
+      "salary": "CAD $85,000 - $110,000/year",
+      "country": "canada",
+      "description": "Develop web applications using modern technologies. JavaScript, React, and Node.js experience preferred.",
+      "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Remote", "Tech"]
+    },
+    {
+      "id": 13,
+      "title": "Business Analyst",
+      "company": "Maple Analytics",
+      "location": "Vancouver, BC",
+      "salary": "CAD $75,000 - $95,000/year",
+      "country": "canada",
+      "description": "Analyze business processes and provide insights. SQL, Excel, and analytical skills required.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Analytics", "Business"]
+    },
+    {
+      "id": 14,
+      "title": "Project Manager",
+      "company": "Prairie Project Management",
+      "location": "Calgary, AB",
+      "salary": "CAD $80,000 - $105,000/year",
+      "country": "canada",
+      "description": "Manage IT projects from inception to completion. PMP certification and experience preferred.",
+      "image": "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Management", "IT"]
+    },
+    {
+      "id": 15,
+      "title": "Nursing Professional",
+      "company": "Canadian Healthcare Network",
+      "location": "Montreal, QC",
+      "salary": "CAD $70,000 - $90,000/year",
+      "country": "canada",
+      "description": "Provide patient care in a modern healthcare facility. RN certification and French language skills preferred.",
+      "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Healthcare", "Nursing"]
+    },
+    {
+      "id": 16,
+      "title": "Environmental Scientist",
+      "company": "Green Canada Research",
+      "location": "Ottawa, ON",
+      "salary": "CAD $65,000 - $85,000/year",
+      "country": "canada",
+      "description": "Conduct environmental research and impact assessments. Environmental science degree and GIS experience required.",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Environment", "Research"]
+    },
+    {
+      "id": 17,
+      "title": "Supply Chain Manager",
+      "company": "Logistics Canada Inc.",
+      "location": "Winnipeg, MB",
+      "salary": "CAD $75,000 - $100,000/year",
+      "country": "canada",
+      "description": "Optimize supply chain operations and logistics. Supply chain certification and management experience required.",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Logistics", "Management"]
+    },
+    {
+      "id": 18,
+      "title": "AI/ML Engineer",
+      "company": "Canadian AI Labs",
+      "location": "Waterloo, ON",
+      "salary": "CAD $90,000 - $130,000/year",
+      "country": "canada",
+      "description": "Develop machine learning models and AI solutions. Python, TensorFlow, and research experience required.",
+      "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "AI", "Research"]
+    },
+    {
+      "id": 19,
+      "title": "Housewife",
+      "company": "Canadian Home Services",
+      "location": "Various Locations",
+      "salary": "CAD $35,000 - $55,000/year",
+      "country": "canada",
+      "description": "Provide domestic care and household management. Experience in cooking, cleaning, and childcare preferred.",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Domestic", "Care"]
+    },
+    {
+      "id": 20,
+      "title": "Plumber",
+      "company": "Maple Leaf Plumbing",
+      "location": "Toronto, ON",
+      "salary": "CAD $60,000 - $90,000/year",
+      "country": "canada",
+      "description": "Install and repair plumbing systems. License and experience required. Competitive benefits package offered.",
+      "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Trades", "Construction"]
+    },
+    {
+      "id": 21,
+      "title": "Cleaner",
+      "company": "True North Cleaners",
+      "location": "Vancouver, BC",
+      "salary": "CAD $30,000 - $48,000/year",
+      "country": "canada",
+      "description": "Maintain clean and sanitary environments. Attention to detail and reliability are essential. Flexible hours available.",
+      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80",
+      "tags": ["Full-time", "Part-time", "Maintenance"]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "fullName": "John Smith",
+      "email": "john.smith@email.com",
+      "phone": "+1-555-123-4567",
+      "nationality": "Indian",
+      "dob": "1990-05-15",
+      "address": "123 Main Street, Mumbai, Maharashtra 400001"
+    },
+    {
+      "id": 2,
+      "fullName": "Priya Sharma",
+      "email": "priya.sharma@email.com",
+      "phone": "+1-555-234-5678",
+      "nationality": "Indian",
+      "dob": "1992-08-22",
+      "address": "456 Oak Avenue, Delhi 110001"
+    },
+    {
+      "id": 3,
+      "fullName": "Amit Kumar",
+      "email": "amit.kumar@email.com",
+      "phone": "+1-555-345-6789",
+      "nationality": "Indian",
+      "dob": "1988-03-10",
+      "address": "789 Pine Road, Bangalore 560001"
+    }
+  ],
+  "applications": [
+    {
+      "id": 1,
+      "jobId": 1,
+      "jobTitle": "Software Engineer",
+      "company": "TechCorp Inc.",
+      "applicantName": "John Smith",
+      "applicantEmail": "john.smith@email.com",
+      "applicantPhone": "+1-555-123-4567",
+      "coverLetter": "I am a skilled software engineer with 5 years of experience...",
+      "appliedAt": "2025-01-15T10:30:00Z",
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "jobId": 12,
+      "jobTitle": "Software Developer",
+      "company": "Northern Tech Solutions",
+      "applicantName": "Priya Sharma",
+      "applicantEmail": "priya.sharma@email.com",
+      "applicantPhone": "+1-555-234-5678",
+      "coverLetter": "I have extensive experience in React and Node.js...",
+      "appliedAt": "2025-01-16T14:20:00Z",
+      "status": "reviewing"
+    }
+  ],
+  "stats": {
+    "totalJobs": 21,
+    "usaJobs": 11,
+    "canadaJobs": 10,
+    "successfulPlacements": 1250,
+    "happyCandidates": 3500,
+    "partnerCompanies": 150
+  }
+}
+
